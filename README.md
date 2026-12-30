@@ -120,7 +120,7 @@ Desk is not in the App Store. You sideload it with your own Apple ID:
 
 What Desk does to stay small and safe:
 
-- **Pairing.** A 6-digit code from the Mac, five tries a minute. The Mac stores only hashes of the code and sessions, plus the code itself in a file only you can read.
+- **Pairing.** A 6-digit code from the Mac, five tries a minute and twenty wrong codes an hour. The Mac stores only hashes of the code and sessions, plus the code itself in a file only you can read.
 - **Home network only.** The helper refuses public addresses.
 - **Locks, doors, gates, garages and alarms are view only.** The helper refuses them whatever the page sends. A scene that includes one is refused too.
 - **A fixed list of Mac actions.** The screen sends an id. The Mac runs the matching line of `mac/actions.json`, without a shell.
@@ -139,8 +139,9 @@ Desk is meant for all iPads and iPhones on iOS or iPadOS 17 and later.
 | --- | --- |
 | **On a device** | The app this version was made from was tested on an iPad Pro 10.5-inch. |
 | **In WebKit, the engine behind Safari** | Every page at the screen sizes of iPad mini, 9.7, 10.5, 11 and 13 inch, iPhone SE, 15 and Pro Max, upright and on the side. |
+| **Against stand-in servers** | Home Assistant, a calendar link and a feed: reading them, switching a light, and refusing locks and garages. |
 | **Not tested on a device** | This public version of the native app, which has only been compiled. Every iPhone. Every other iPad. Notches and the Dynamic Island. |
-| **Not tested in this version** | Home Assistant, calendar links, a feed, SSH machines and Docker against live systems. The login service. Desk Keys pressing keys. Starting Sidecar. |
+| **Not tested in this version** | A real Home Assistant, calendar or feed. SSH machines and Docker. The login service. Desk Keys pressing keys. Starting Sidecar. |
 
 If you try one of these, a note in an issue helps.
 
