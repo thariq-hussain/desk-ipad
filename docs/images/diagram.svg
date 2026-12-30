@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-label="An iPad or iPhone talks to the helper on your Mac over your home network. The helper reads your integrations and keeps the tokens.">
+  <style>
+    text { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #edf1f3 }
+    .d { fill: #9ba6af; font-size: 17px } .h { font-size: 23px; font-weight: 600 } .t { fill: #3cc7b3; font-size: 16px; font-weight: 600 } .a { fill: #e3b56c; font-size: 16px; font-weight: 600 }
+    .b { fill: #151a1e; stroke: #333c44 } .l { stroke: #3cc7b3; stroke-width: 2.5; fill: none } .m { stroke: #67727c; stroke-width: 2; fill: none }
+  </style>
+  <rect width="1200" height="520" rx="28" fill="#0b0e11"/>
+  <rect class="b" x="50" y="140" width="270" height="240" rx="26"/>
+  <rect x="82" y="172" width="76" height="54" rx="9" fill="#0b0e11" stroke="#3cc7b3" stroke-width="2.5"/>
+  <rect x="172" y="172" width="30" height="54" rx="8" fill="#0b0e11" stroke="#3cc7b3" stroke-width="2.5"/>
+  <text class="h" x="82" y="268">iPad or iPhone</text>
+  <text class="d" x="82" y="300">Shows pages, sends taps</text>
+  <text class="d" x="82" y="328">Holds one pairing cookie</text>
+  <text class="d" x="82" y="356">No tokens</text>
+  <path class="l" d="M334 246H454M444 238l10 8-10 8"/><path class="l" d="M454 276H334M344 268l-10 8 10 8"/>
+  <text class="t" x="394" y="222" text-anchor="middle">home network</text>
+  <text class="a" x="394" y="310" text-anchor="middle">not encrypted</text>
+  <rect class="b" x="468" y="60" width="290" height="400" rx="26" style="stroke:#3cc7b3;stroke-width:2"/>
+  <text class="h" x="500" y="112">Helper on your Mac</text>
+  <text class="d" x="500" y="142">Node, no dependencies</text>
+  <g><rect x="500" y="166" width="226" height="74" rx="14" fill="#1c2227"/><text x="518" y="197" font-size="17" font-weight="600">Rules</text><text class="d" x="518" y="222" style="font-size:15px">pairing, locks view only</text></g>
+  <g><rect x="500" y="252" width="226" height="74" rx="14" fill="#1c2227"/><text x="518" y="283" font-size="17" font-weight="600">Modules you switch on</text><text class="d" x="518" y="308" style="font-size:15px">one small file each</text></g>
+  <g><rect x="500" y="338" width="226" height="92" rx="14" fill="#1c2227"/><text x="518" y="369" font-size="17" font-weight="600">config/</text><text class="d" x="518" y="394" style="font-size:15px">your rooms and tokens,</text><text class="d" x="518" y="414" style="font-size:15px">ignored by Git</text></g>
+  <path class="m" d="M758 260H806V96H846M806 172H846M806 248H846M806 324H846M806 260V400H846"/>
+  <g font-size="18" font-weight="600">
+    <rect class="b" x="846" y="66" width="304" height="60" rx="16"/><text x="868" y="102">This Mac <tspan class="d" font-weight="400">a fixed list of actions</tspan></text>
+    <rect class="b" x="846" y="142" width="304" height="60" rx="16"/><text x="868" y="178">Home Assistant <tspan class="d" font-weight="400">lights, scenes</tspan></text>
+    <rect class="b" x="846" y="218" width="304" height="60" rx="16"/><text x="868" y="254">Machines <tspan class="d" font-weight="400">SSH, read only</tspan></text>
+    <rect class="b" x="846" y="294" width="304" height="60" rx="16"/><text x="868" y="330">Calendar, weather <tspan class="d" font-weight="400">web</tspan></text>
+    <rect class="b" x="846" y="370" width="304" height="60" rx="16"/><text x="868" y="406">Your own feed <tspan class="d" font-weight="400">any JSON</tspan></text>
+  </g>
+</svg>

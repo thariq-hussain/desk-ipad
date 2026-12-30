@@ -1,0 +1,6 @@
+// Shared settings. Yours go in Local.xcconfig, which git ignores.
+DESK_BUNDLE_ID = com.example.desk
+DESK_TEAM =
+#include? "Local.xcconfig"
+PRODUCT_BUNDLE_IDENTIFIER = $(DESK_BUNDLE_ID)
+DEVELOPMENT_TEAM = $(DESK_TEAM)

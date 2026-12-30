@@ -1,0 +1,6 @@
+// Copy this file to Local.xcconfig and fill in both lines.
+// DESK_BUNDLE_ID: any name of your own, letters and dots. It must be unique to you.
+// DESK_TEAM: 10 characters. Add your Apple ID in Xcode > Settings > Accounts, then open the project, pick your team
+// under Signing & Capabilities once, and read the value Xcode shows for DEVELOPMENT_TEAM in Build Settings.
+DESK_BUNDLE_ID = com.example.desk
+DESK_TEAM =

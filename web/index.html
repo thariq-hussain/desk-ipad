@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Desk">
+<meta name="theme-color" content="#0b0e11">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icon-180.png">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<link rel="preload" href="/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/system.css">
+<link rel="stylesheet" href="/css/desk.css">
+<title>Desk</title>
+</head>
+<body>
+<canvas id="field" aria-hidden="true"></canvas>
+<div id="app">
+  <nav id="top" aria-label="Pages">
+    <div class="nav"></div>
+    <div class="tools">
+      <button id="trackpad" class="iconbtn" aria-label="Trackpad and keyboard for the Mac" hidden></button>
+      <button id="eye" class="iconbtn"></button>
+      <button id="snd" class="iconbtn"></button>
+      <button id="conn" class="iconbtn" aria-label="Connecting"><i class="dot"></i></button>
+    </div>
+  </nav>
+  <main id="pages"></main>
+  <nav id="bar" aria-label="Touch bar for the Mac" hidden></nav>
+  <button id="barhandle" aria-label="Show the touch bar"></button>
+</div>
+<div id="offline" hidden></div>
+<div id="away" hidden></div>
+<div id="night" hidden><div class="n-clock"></div><div class="n-sub"></div></div>
+<div id="pair" hidden></div>
+<script type="module" src="/js/main.js"></script>
+</body>
+</html>

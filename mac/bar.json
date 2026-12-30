@@ -1,0 +1,96 @@
+{
+  "note": "The touch bar. The iPad sends only an id; Desk Keys presses the keys listed here and nothing else. Nothing here quits an app, closes a window, deletes, sends or submits. Copy to config/bar.json to make your own.",
+  "keys": {
+    "chrome.back": {"key": "[", "mods": ["cmd"]},
+    "chrome.fwd": {"key": "]", "mods": ["cmd"]},
+    "chrome.reload": {"key": "r", "mods": ["cmd"]},
+    "chrome.newtab": {"key": "t", "mods": ["cmd"]},
+    "chrome.prevtab": {"key": "left", "mods": ["cmd", "opt"]},
+    "chrome.nexttab": {"key": "right", "mods": ["cmd", "opt"]},
+    "chrome.find": {"key": "f", "mods": ["cmd"]},
+    "chrome.zoomout": {"key": "-", "mods": ["cmd"]},
+    "chrome.zoomin": {"key": "=", "mods": ["cmd"]},
+    "code.palette": {"key": "p", "mods": ["cmd", "shift"]},
+    "code.open": {"key": "p", "mods": ["cmd"]},
+    "code.term": {"key": "`", "mods": ["ctrl"]},
+    "code.side": {"key": "b", "mods": ["cmd"]},
+    "code.findall": {"key": "f", "mods": ["cmd", "shift"]},
+    "code.git": {"key": "g", "mods": ["ctrl", "shift"]},
+    "code.save": {"key": "s", "mods": ["cmd"]},
+    "code.back": {"key": "-", "mods": ["ctrl"]},
+    "code.fwd": {"key": "-", "mods": ["ctrl", "shift"]},
+    "finder.back": {"key": "[", "mods": ["cmd"]},
+    "finder.fwd": {"key": "]", "mods": ["cmd"]},
+    "finder.newwin": {"key": "n", "mods": ["cmd"]},
+    "finder.goto": {"key": "g", "mods": ["cmd", "shift"]},
+    "finder.home": {"key": "h", "mods": ["cmd", "shift"]},
+    "finder.downloads": {"key": "l", "mods": ["cmd", "opt"]},
+    "finder.icons": {"key": "1", "mods": ["cmd"]},
+    "finder.list": {"key": "2", "mods": ["cmd"]},
+    "finder.preview": {"key": "y", "mods": ["cmd"]},
+    "safari.back": {"key": "[", "mods": ["cmd"]},
+    "safari.fwd": {"key": "]", "mods": ["cmd"]},
+    "safari.reload": {"key": "r", "mods": ["cmd"]},
+    "safari.newtab": {"key": "t", "mods": ["cmd"]},
+    "safari.prevtab": {"key": "tab", "mods": ["ctrl", "shift"]},
+    "safari.nexttab": {"key": "tab", "mods": ["ctrl"]},
+    "safari.find": {"key": "f", "mods": ["cmd"]}
+  },
+  "apps": {
+    "com.apple.Safari": {
+      "name": "Safari",
+      "controls": [
+        {"id": "safari.back", "label": "Back", "glyph": "back"},
+        {"id": "safari.fwd", "label": "Forward", "glyph": "chev"},
+        {"id": "safari.reload", "label": "Reload", "glyph": "reload"},
+        {"id": "safari.newtab", "label": "New tab", "glyph": "plus"},
+        {"id": "safari.prevtab", "label": "Previous tab", "glyph": "tableft"},
+        {"id": "safari.nexttab", "label": "Next tab", "glyph": "tabright"},
+        {"id": "safari.find", "label": "Find", "glyph": "search"}
+      ]
+    },
+    "com.apple.finder": {
+      "name": "Finder",
+      "controls": [
+        {"id": "finder.back", "label": "Back", "glyph": "back"},
+        {"id": "finder.fwd", "label": "Forward", "glyph": "chev"},
+        {"id": "finder.newwin", "label": "New window", "glyph": "plus"},
+        {"id": "finder.goto", "label": "Go to folder", "glyph": "folder"},
+        {"id": "finder.home", "label": "Home", "glyph": "home"},
+        {"id": "finder.downloads", "label": "Downloads", "glyph": "download"},
+        {"id": "finder.icons", "label": "Icons", "glyph": "grid"},
+        {"id": "finder.list", "label": "List", "glyph": "list"},
+        {"id": "finder.preview", "label": "Quick Look", "glyph": "eye"}
+      ]
+    },
+    "com.google.Chrome": {
+      "name": "Chrome",
+      "controls": [
+        {"id": "chrome.back", "label": "Back", "glyph": "back"},
+        {"id": "chrome.fwd", "label": "Forward", "glyph": "chev"},
+        {"id": "chrome.reload", "label": "Reload", "glyph": "reload"},
+        {"id": "chrome.newtab", "label": "New tab", "glyph": "plus"},
+        {"id": "chrome.prevtab", "label": "Previous tab", "glyph": "tableft"},
+        {"id": "chrome.nexttab", "label": "Next tab", "glyph": "tabright"},
+        {"id": "chrome.find", "label": "Find", "glyph": "search"},
+        {"id": "chrome.zoomout", "label": "Smaller", "glyph": "zoomout"},
+        {"id": "chrome.zoomin", "label": "Bigger", "glyph": "zoomin"}
+      ]
+    },
+    "com.microsoft.VSCode": {
+      "name": "VS Code",
+      "controls": [
+        {"id": "code.palette", "label": "Commands", "glyph": "command"},
+        {"id": "code.open", "label": "Go to file", "glyph": "search"},
+        {"id": "code.term", "label": "Terminal", "glyph": "terminal"},
+        {"id": "code.side", "label": "Sidebar", "glyph": "sidebar"},
+        {"id": "code.findall", "label": "Search files", "glyph": "searchfiles"},
+        {"id": "code.git", "label": "Source control", "glyph": "branch"},
+        {"id": "code.save", "label": "Save", "glyph": "check"},
+        {"id": "code.back", "label": "Back", "glyph": "back"},
+        {"id": "code.fwd", "label": "Forward", "glyph": "chev"}
+      ]
+    }
+  },
+  "media": [{"id": "media.prev", "label": "Previous", "glyph": "prev"}, {"id": "media.playpause", "label": "Play or pause", "glyph": "playpause"}, {"id": "media.next", "label": "Next", "glyph": "next"}]
+}

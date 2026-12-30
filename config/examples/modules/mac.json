@@ -1,0 +1,6 @@
+{
+  "name": "Mac",
+  "role": "Runs Desk",
+  "presence": true,
+  "apps": ["com.apple.Safari", "com.apple.Notes", "com.apple.iCal", "com.apple.Music", "com.apple.Terminal"]
+}

@@ -1,0 +1,25 @@
+{
+  "url": "http://homeassistant.local:8123",
+  "unlockedReminderMinutes": 5,
+  "rooms": [
+    {
+      "name": "Studio",
+      "devices": [
+        { "entity": "light.example_ceiling", "name": "Ceiling", "icon": "ceiling" },
+        { "entity": "light.example_lamp", "name": "Lamp", "icon": "lamp" },
+        { "entity": "cover.example_blind", "name": "Blind", "icon": "curtain" },
+        { "entity": "fan.example_fan", "name": "Fan", "icon": "fan" }
+      ]
+    },
+    {
+      "name": "Entry",
+      "devices": [
+        { "entity": "lock.example_front", "name": "Front door", "icon": "door" }
+      ]
+    }
+  ],
+  "scenes": [
+    { "entity": "scene.example_bright", "name": "Bright" },
+    { "entity": "scene.example_dim", "name": "Dim" }
+  ]
+}

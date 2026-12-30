@@ -1,0 +1,25 @@
+# Everything about one owner lives in config/, and only the examples are shared.
+/config/*
+!/config/examples/
+!/config/README.md
+
+# Signing and local builds
+/ios/Local.xcconfig
+/ios/build/
+/build/
+xcuserdata/
+*.xcuserstate
+*.mobileprovision
+*.p12
+*.ipa
+/mac/appicon
+/mac/deskkeys
+/mac/sidecar
+
+# The usual
+node_modules/
+.DS_Store
+*.log
+.env
+.env.*
+/shots/

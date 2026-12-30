@@ -1,0 +1,12 @@
+{
+  "name": "Desk",
+  "timeZone": "Europe/Paris",
+  "port": 7420,
+  "hideAmounts": true,
+  "display": {
+    "ambientAfterMinutes": 3,
+    "blackAfterMinutes": 5,
+    "dimAfterMinutes": 15,
+    "night": { "from": "23:30", "to": "06:00" }
+  }
+}

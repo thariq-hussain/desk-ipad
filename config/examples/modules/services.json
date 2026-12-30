@@ -1,0 +1,12 @@
+{
+  "links": [
+    { "name": "Router", "url": "http://router.local" }
+  ],
+  "docker": {
+    "ssh": "server",
+    "address": "server.local",
+    "hide": ["database"],
+    "names": { "photo-library": "Photos" },
+    "urls": {}
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "note": "The only things the iPad can ask this Mac to do. Each runs one fixed program with fixed arguments and no shell; the iPad sends only the id. To use your own list, copy this file to config/actions.json. Never add anything that unlocks a door, deletes, sends or pays.",
+  "actions": [
+    { "id": "terminal", "label": "Terminal", "sub": "New window", "group": "Terminal", "glyph": "terminal", "run": ["open", "-a", "Terminal", "~"] },
+    { "id": "vol-down", "label": "Quieter", "group": "Mac", "glyph": "vol-down", "run": ["osascript", "-e", "set volume output volume ((output volume of (get volume settings)) - 8)"] },
+    { "id": "vol-up", "label": "Louder", "group": "Mac", "glyph": "vol-up", "run": ["osascript", "-e", "set volume output volume ((output volume of (get volume settings)) + 8)"] },
+    { "id": "mute", "label": "Mute", "group": "Mac", "glyph": "mute", "run": ["osascript", "-e", "set volume output muted (not (output muted of (get volume settings)))"] },
+    { "id": "display-sleep", "label": "Screens off", "sub": "The Mac keeps running", "group": "Mac", "glyph": "desktop", "run": ["pmset", "displaysleepnow"] },
+    { "id": "mac-sleep", "label": "Sleep", "sub": "The whole Mac, asks twice", "group": "Mac", "glyph": "moon", "confirm": true, "run": ["pmset", "sleepnow"] }
+  ]
+}

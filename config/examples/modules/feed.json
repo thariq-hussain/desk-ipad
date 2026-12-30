@@ -1,0 +1,5 @@
+{
+  "url": "http://localhost:8080/desk.json",
+  "runUrl": "http://localhost:8080/runs/{id}.json",
+  "refreshSeconds": 20
+}

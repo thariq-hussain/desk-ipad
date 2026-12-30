@@ -1,0 +1,6 @@
+{
+  "hosts": [
+    { "id": "server", "name": "Server", "role": "Runs the containers", "ssh": "server", "icon": "database", "hotAt": 85 },
+    { "id": "workbench", "name": "Workbench", "role": "Linux desktop", "ssh": "user@workbench.local", "icon": "desktop", "sometimesOff": true }
+  ]
+}

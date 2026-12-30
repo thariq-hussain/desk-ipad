@@ -1,0 +1,16 @@
+{
+  "name": "desk-ipad",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An always-on command center for an iPad or iPhone, served by a small helper on your Mac.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "start": "node helper/server.js",
+    "demo": "node helper/server.js --demo",
+    "enable": "node scripts/enable.mjs",
+    "test": "node --test test/*.test.js",
+    "check": "node scripts/check.mjs"
+  },
+  "engines": { "node": ">=22" }
+}
